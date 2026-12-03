@@ -1,0 +1,10 @@
+/* KELGAMES — Clear Sans yerine cihazın kendi arayüz yazı tipi.
+   2048 bu dosyayı istiyordu; eksik olduğu için konsolda 404 görünüyordu.
+   Gerçek yazı tipi dosyası depoya eklenmediği için sistem yazı tipine düşer. */
+@font-face {
+  font-family: "Clear Sans";
+  font-style: normal;
+  font-weight: 300 800;
+  font-display: swap;
+  src: local("Clear Sans"), local("Segoe UI"), local("Helvetica Neue"), local("Arial");
+}
