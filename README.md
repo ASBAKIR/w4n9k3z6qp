@@ -1,4 +1,3 @@
-# kelgames-games-7
+# KELGAMES
 
-KELGAMES oyun dosyaları (7. parça).
-https://acucore-1329.github.io/kelgames-games-7/
+Oyun dosyaları.
